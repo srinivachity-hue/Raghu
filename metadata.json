@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA AI",
+  "description": "Professional AI-powered Social Media Intelligence platform for creators and marketers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
